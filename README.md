@@ -15,6 +15,7 @@
 ![Awesome Claude Code — PHP Architecture Toolkit](docs/img.png)
 
 ## Quick Start
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 
 ```bash
 /plugin marketplace add dykyi-roman/awesome-claude-code
